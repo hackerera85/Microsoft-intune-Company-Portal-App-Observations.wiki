@@ -1,4 +1,4 @@
-Welcome to the Microsoft-intune-Company-Portal-App-Observations wiki!
+Welcome to the Microsoft-intune-Company-Portal-App-Observations wiki! By Harsh Mukeshbhai Joshi
 
 # https://play.google.com/store/apps/details?id=com.microsoft.windowsintune.companyportal
 
